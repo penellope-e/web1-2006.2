@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Programa de Soma</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Programa de Soma</h2>
+
+    <label>X:</label>
+    <input type="number" id="x" value="10">
+
+    <br><br>
+
+    <label>Y:</label>
+    <input type="number" id="y" value="5">
+
+    <br><br>
+
+    <button onclick="somar()">SOMAR</button>
+
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Programa de Soma</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Programa de Soma</h2>
+
+    <label>X:</label>
+    <input type="number" id="x" value="10">
+
+    <br><br>
+
+    <label>Y:</label>
+    <input type="number" id="y" value="5">
+
+    <br><br>unction somar() {
+
+    let x = Number(document.getElementById("x").value);
+
+    let y = Number(document.getElementById("y").value);
+
+    let resultado = x + y;
+
+    document.getElementById("resultado").innerHTML =
+        x + " + " + y + " = " + resultado;
+
+}
+
+    <button onclick="somar()">SOMAR</button>
+
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
